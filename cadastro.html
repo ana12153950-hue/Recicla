@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RECICLA BARCARENA | CADASTRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+  <header>
+    <img src="img/simbolo-de-reciclagem.png" alt="simbolo-reciclagem" class="logo">
+    
+    <nav>
+        <ul class="menu">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="informacoes.html">Informações</a></li>
+            <li><a href="cronograma.html">Cronograma</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="centros.html">Centros</a></li>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <h1>RECICLA DARCARENA</h1>
+</header>
+
+
+    <main>
+    <section id="sec-1">
+        <div class="info-reci">
+        <h2>REALIZE SEU CADASTRO</h2>
+        <p class="section-info">
+            Cadastre-se para ajudar a mapear a demanda de coleta de resíduos sólidos em seu bairro.
+        </p>
+        </div>
+        
+        <div class="importancia-reci">
+            <h2 id="icone-question-verde">Por que me cadastrar?</h2>
+            <ul id="importancia-reci">
+                <li>Ajuda a prefeitura a entender a demanda de cada região</li>
+                <li>Contribui para o planejamento de rotas de coleta mais eficientes</li>
+                <li>Permite melhorias no serviço de coleta seletiva</li>
+                <li>Seus dados são protegidos e usados apenas para fins estatísticos</li>
+            </ul>
+        </div>
+
+
+            <h2 id="forms">FORMULÁRIO DE CADASTRO</h2>
+        <div class="forms">
+  
+
+  <form class="cad" id="formCadastro" action="enviar" method="post">
+
+
+    <label for="nome"> Nome completo</label>
+    <input class="campos-cad" type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+
+    <label for="email"> E-mail</label>
+    <input class="campos-cad" type="email" id="email" name="email" placeholder="Digite seu e-mail">
+
+    <label for="cpf"> CPF</label>
+    <input class="campos-cad" type="text" id="cpf" name="cpf" placeholder="Digite apenas números (11 dígitos)">
+
+    <label for="senha"> Senha</label>
+    <input class="campos-cad" type="password" id="senha" name="senha" placeholder="Digite sua senha">
+
+    <label for="confirmar_senha"> Confirme sua senha</label>
+    <input class="campos-cad" type="password" id="confirmar_senha" name="confirmar_senha" placeholder="Confirme sua senha">
+
+    <label for="rua"> Endereço</label>
+    <input class="campos-cad" type="text" id="rua" name="rua" placeholder="Bairro/Rua">
+
+    <label for="numero"> Número</label>
+    <input class="campos-cad" type="number" id="numero" name="numero" placeholder="Número">
+
+    <label for="bairro"> Selecione seu bairro</label>
+    <input class="campos-cad" list="bairros" id="bairro" name="bairro" placeholder="Digite ou escolha um bairro">
+
+    <datalist id="bairros">
+      <option value="Arapiranga">
+      <option value="Arienga">
+      <option value="Bairro Novo">
+      <option value="Beira Rio">
+      <option value="Boa Morte">
+      <option value="Cafezal">
+      <option value="Centro">
+      <option value="Curuçamba">
+      <option value="Guajará do Icaraú">
+      <option value="Guajarúna">
+      <option value="Jardim Cabano">
+      <option value="Landi">
+      <option value="Laranjal">
+      <option value="Limeira">
+      <option value="Murucupi">
+      <option value="Nazaré">
+      <option value="Novo Horizonte">
+      <option value="Novo Paraíso">
+      <option value="Pedreira">
+      <option value="Poção">
+      <option value="Santa Rosa">
+      <option value="Santo Antônio">
+      <option value="São Felipe">
+      <option value="São Francisco">
+      <option value="São José">
+      <option value="São Luís">
+      <option value="São Pedro">
+      <option value="Turuí">
+      <option value="Tucumandeua">
+      <option value="Vila de Itupanema">
+      <option value="Vila do Conde">
+      <option value="Vila dos Cabanos">
+      <option value="Vista Alegre de São João">
+      <option value="Água Verde">
+      <option value="Zita Cunha">
+    </datalist>
+
+    <button id="btn-maps" type="submit">Realizar cadastro</button>
+
+  </form>
+</div>
+
+                <div class="info-reci">
+                    <p>
+                <h2>Privacidade e Proteção de Dados</h2>
+                Seus dados pessoais são protegidos de acordo com a Lei Geral de Proteção de Dados (LGPD). As informações coletadas serão<br>
+                utilizadas exclusivamente para fins de planejamento e melhoria do serviço de coleta seletiva em Belém. Seus dados não<br>
+                serão compartilhados com terceiros sem sua autorização.<br>
+                    </p>
+                </div>
+
+        
+        <script src="script.js"></script>
+        <button id="btnTopo" onclick="voltarTopo()">⬆ Topo</button>
+    </main>
+
+
+<footer class="footer">
+
+    <div class="footer-top">
+        <div class="footer-contato">
+            <h4>PREFEITURA MUNICIPAL DE DARCARENA</h4>
+            <p>
+                Atendimento segunda a sexta-feira 08:00 às 14:00<br>
+                <br>
+               
+                Telefone: (91) 99999-999<br>
+                <br>
+                
+                Atendimento presencial
+                R. José Peixoto<br>
+                Endereço 789 <br>
+                CEP 1323-890
+            </p>
+        </div>   
+
+        <div class="footer-recicla">
+            <h4>RESÍDUOS SÓLIDOS DARCARENA</h4>
+            <p>
+                Promovendo o manejo correto de resíduos<br>
+                sólidos para uma Barcarena mais sustentável.
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h4>CRIADO E DESENVOLVIDO</h4>
+            <p class="creditos">
+                Turma Curso Técnico em Tecnologia da Informação<br>
+                 — NEP SENAC BARCARENA 2025<br>
+                 Protótipo acadêmico.
+                 
+            </p>
+        </div> 
+
+    </div>
+
+    <div class="footer-copy">
+        © 2025 Sousa A.C.C — Todos os direitos reservados.
+    </div>
+
+</footer> 
+
+    
+</body>
+
+
+</html>
